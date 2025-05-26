@@ -14,12 +14,12 @@ It is supposed to be used as a **template for other GitHub users' portfolios**. 
 
 
 ```sh
-git clone https://github.com/jirihofman/portfolio.git
+git clone https://github.com/SoulDev0108/portfolio.git
 cd portfolio
 ```
 
 ### Environment variables
-Create a `.env` file similar to [`.env.example`](https://github.com/jirihofman/profile/blob/main/.env.example).
+Create a `.env` file similar to [`.env.example`](https://github.com/SoulDev0108/profile/blob/main/.env.example).
 ```sh
 mv .env.example .env.local
 ```
